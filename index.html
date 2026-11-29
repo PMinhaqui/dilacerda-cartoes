@@ -14,14 +14,6 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
     <style>
-
-        .logo-di {
-    color: var(--black);
-}
-
-.logo-lacerda {
-    color: var(--red-primary);
-}
         :root {
             --red-primary: #C8102E; /* Vermelho Corporativo Premium */
             --red-gradient: linear-gradient(135deg, #ffffff 0%, #f39999 100%);
@@ -33,6 +25,14 @@
             --green-wpp: #25D366;
             --font-logo: 'Montserrat', sans-serif;
             --font-body: 'Inter', sans-serif;
+        }
+
+        .logo-di {
+            color: var(--black);
+        }
+
+        .logo-lacerda {
+            color: var(--red-primary);
         }
 
         * {
@@ -63,7 +63,7 @@
             padding-bottom: 40px;
         }
 
-        /* Curva Fluida Vermelha no Topo */
+        /* Curva Fluida no Topo */
         .top-curve {
             position: absolute;
             top: 0;
@@ -74,7 +74,7 @@
             border-bottom-left-radius: 40% 15%;
             border-bottom-right-radius: 40% 15%;
             z-index: 1;
-            box-shadow: 0 10px 30px rgba(200, 16, 46, 0.3);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
         }
 
         /* Área de Conteúdo (Sobrepõe a curva) */
@@ -96,7 +96,6 @@
 
         .logo-area h1 {
             font-family: var(--font-logo);
-            color: var(--white);
             font-size: 2.2rem;
             letter-spacing: 1px;
             font-weight: 800;
@@ -105,7 +104,7 @@
         .slogan {
             color: rgb(185, 36, 36);
             font-size: 0.95rem;
-            font-weight: 400;
+            font-weight: 500;
             letter-spacing: 0.5px;
             margin-top: 5px;
         }
@@ -133,8 +132,7 @@
             color: var(--red-primary);
             font-size: 0.85rem;
             font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 2px;
+            letter-spacing: 0.5px;
             margin-top: 4px;
             margin-bottom: 15px;
         }
@@ -162,8 +160,8 @@
         .icon-btn:hover {
             background: var(--red-primary);
             color: var(--white);
-            transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(200, 16, 46, 0.2);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.06);
         }
 
         /* Botão Principal do WhatsApp */
@@ -180,15 +178,15 @@
             gap: 10px;
             font-weight: 600;
             font-size: 1.05rem;
-            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.06);
             margin-bottom: 40px;
             transition: all 0.3s ease;
             animation: slideUp 1s ease;
         }
 
         .main-cta:hover {
-            transform: translateY(-3px) scale(1.02);
-            box-shadow: 0 12px 25px rgba(37, 211, 102, 0.4);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 25px rgba(37, 211, 102, 0.35);
         }
 
         .main-cta i {
@@ -208,62 +206,23 @@
             width: 100%;
         }
 
-        /* Grid de Diferenciais */
-        .diferenciais-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 15px;
-            width: 100%;
-            margin-bottom: 40px;
-        }
-
-        .dif-card {
-            background: var(--white);
-            padding: 20px 15px;
-            border-radius: 12px;
-            text-align: center;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
-            border: 1px solid rgba(0,0,0,0.02);
-            transition: all 0.3s ease;
-        }
-
-        .dif-card:hover {
-            border-color: rgba(200, 16, 46, 0.2);
-            transform: translateY(-2px);
-        }
-
-        .dif-card i {
-            color: var(--red-primary);
-            font-size: 1.8rem;
-            margin-bottom: 10px;
-            display: block;
-        }
-
-        .dif-card span {
-            color: var(--graphite);
-            font-size: 0.75rem;
-            font-weight: 600;
-            line-height: 1.3;
-            display: block;
-        }
-
-/* Seção Empresas Representadas - Tema Claro (Igual ao Cartão) */
+        /* Seção Empresas Representadas - Tema Claro */
         .empresas-section {
             width: 100%;
-            background: var(--white); /* Fundo branco igual ao perfil */
+            background: var(--white);
             border-radius: 16px;
             padding: 30px 25px;
             margin-bottom: 40px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.06); /* Mesma sombra suave do perfil */
+            box-shadow: 0 10px 25px rgba(0,0,0,0.06);
             border: 1px solid rgba(0,0,0,0.01);
         }
 
         .empresas-section .section-title {
-            color: var(--black); /* Título escuro */
+            color: var(--black);
         }
 
         .empresa-card {
-            background: var(--gray-light); /* Fundo cinza bem suave para dar contraste com o branco */
+            background: var(--gray-light);
             border: 1px solid rgba(0, 0, 0, 0.04);
             border-radius: 12px;
             padding: 20px;
@@ -274,7 +233,7 @@
         }
 
         .empresa-card:hover {
-            border-color: rgba(200, 16, 46, 0.2); /* Borda avermelhada ao passar o mouse */
+            border-color: rgba(200, 16, 46, 0.2);
             transform: translateY(-2px);
         }
 
@@ -297,17 +256,54 @@
         }
 
         .empresa-desc {
-            color: var(--gray-text); /* Texto de descrição no padrão cinza */
+            color: var(--gray-text);
             font-size: 0.8rem;
             font-weight: 500;
         }
 
+        .empresa-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 100%;
+        }
+
+        .btn-catalogo {
+            background: var(--white);
+            color: var(--graphite);
+            border: 1px solid rgba(42, 42, 42, 0.22);
+            padding: 12px;
+            border-radius: 12px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-catalogo:hover {
+            background: #EAECEF;
+            color: var(--black);
+            border-color: var(--red-primary);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+        }
+
+        .btn-catalogo i {
+            color: var(--red-primary);
+            font-size: 1rem;
+        }
+
         .btn-premium {
             background: transparent;
-            color: var(--red-primary); /* Botão com texto vermelho */
-            border: 1px solid rgba(200, 16, 46, 0.3); /* Borda vermelha suave */
+            color: var(--red-primary);
+            border: 1px solid rgba(200, 16, 46, 0.3);
             padding: 12px;
-            border-radius: 8px;
+            border-radius: 12px;
             text-align: center;
             text-decoration: none;
             font-size: 0.85rem;
@@ -320,9 +316,10 @@
         }
 
         .btn-premium:hover {
-            background: var(--red-primary); /* Fundo fica vermelho ao passar o mouse */
-            color: var(--white); /* Texto fica branco */
-            box-shadow: 0 5px 15px rgba(200, 16, 46, 0.2);
+            background: var(--red-primary);
+            color: var(--white);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.06);
         }
 
         /* Rodapé */
@@ -375,7 +372,6 @@
             </div>
 
             <!-- Perfil / Informações Pessoais -->
-             
             <div class="profile-card">
                 <div class="profile-name">ROBERTO LACERDA</div>
                 <div class="profile-role">
@@ -383,20 +379,20 @@
                 </div>
                 
                 <div class="contact-icons">
-                    <a href="https://wa.me/5581996661842" target="_blank" class="icon-btn" aria-label="WhatsApp">
+                    <a href="https://wa.me/5581996661842" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="WhatsApp">
                         <i class="bi bi-whatsapp"></i>
                     </a>
                     <a href="mailto:comercialdilacerda@gmail.com" class="icon-btn" aria-label="E-mail">
                         <i class="bi bi-envelope"></i>
                     </a>
-                    <a href="https://wa.me/5581996661842" class="icon-btn" aria-label="Website Geral">
+                    <a href="https://wa.me/5581996661842" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Website Geral">
                         <i class="bi bi-globe"></i>
                     </a>
                 </div>
             </div>
 
             <!-- Botão Chamada para Ação Principal -->
-            <a href="https://wa.me/5581996661842" target="_blank" class="main-cta">
+            <a href="https://wa.me/5581996661842" target="_blank" rel="noopener noreferrer" class="main-cta">
                 <i class="bi bi-whatsapp"></i>
                 ATENDIMENTO
             </a>
@@ -410,10 +406,10 @@
                     <div class="empresa-header">
                         <div>
                             <div class="empresa-logo-text">ARTHCO</div>
-                            <div class="empresa-desc">Mobiliário em Aço</div>
+                            <div class="empresa-desc">Arquivos Deslizantes</div>
                         </div>
                     </div>
-                    <a href="https://arthco.com.br" target="_blank" class="btn-premium">
+                    <a href="https://arthco.com.br" target="_blank" rel="noopener noreferrer" class="btn-premium">
                         <i class="bi bi-box-arrow-up-right"></i> Acessar Site
                     </a>
                 </div>
@@ -426,7 +422,7 @@
                             <div class="empresa-desc">Mobiliário Urbano</div>
                         </div>
                     </div>
-                    <a href="https://www.delazzari.com.br" target="_blank" class="btn-premium">
+                    <a href="https://www.delazzari.com.br" target="_blank" rel="noopener noreferrer" class="btn-premium">
                         <i class="bi bi-box-arrow-up-right"></i> Acessar Site
                     </a>
                 </div>
@@ -439,8 +435,8 @@
                             <div class="empresa-desc">Soluções em Mobiliários</div>
                         </div>
                     </div>
-                    <a href="https://sular.com.br/" target="_blank" class="btn-premium">
-                        <i class="bi bi-layers"></i> Acessar Site
+                    <a href="https://sular.com.br/" target="_blank" rel="noopener noreferrer" class="btn-premium">
+                        <i class="bi bi-layers"></i> Conhecer Soluções
                     </a>
                 </div>
 
@@ -452,20 +448,23 @@
                             <div class="empresa-desc">Serviços em Metal</div>
                         </div>
                     </div>
-                    <a href="https://wa.me/5581996661842" target="_blank" class="btn-premium">
-                        <i class="bi bi-calculator"></i> Solicitar Orçamento
-                    </a>
+                    <div class="empresa-actions">
+                        <a href="catalogo-tno.pdf" target="_blank" rel="noopener noreferrer" class="btn-catalogo">
+                            <i class="bi bi-file-earmark-pdf"></i> Ver Catálogo (PDF)
+                        </a>
+                        <a href="https://wa.me/5581996661842?text=Ol%C3%A1%20Roberto%2C%20vi%20o%20cat%C3%A1logo%20da%20TNO%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" class="btn-premium">
+                            <i class="bi bi-calculator"></i> Solicitar Orçamento
+                        </a>
+                    </div>
                 </div>
             </div>
 
-            <!-- Rodapé Endereço -->
+            <!-- Rodapé -->
             <footer>
                 <div class="footer-address">
                     <i class="bi bi-geo-alt-fill"></i>
-                    Rua Professor Bandeira, 92<br>
-                    Iputinga – Recife/PE<br>
-                    CEP 50731-250
-                    
+                    CNPJ 12.806.667/0001-65<br>
+                    Recife/PE
                 </div>
             </footer>
 
